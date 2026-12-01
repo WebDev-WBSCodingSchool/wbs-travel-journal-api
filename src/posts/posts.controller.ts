@@ -1,8 +1,8 @@
 import type { RequestHandler } from 'express';
 import { isValidObjectId, type Types } from 'mongoose';
 import type { z } from 'zod';
-import type { postSchema } from '#schemas';
-import { Post } from '#models';
+import { Post } from './posts.model.ts';
+import type { postSchema } from './posts.schemas.ts';
 
 type PostInputDTO = z.infer<typeof postSchema>;
 type PostDTO = PostInputDTO & {

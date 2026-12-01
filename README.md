@@ -20,19 +20,25 @@ Starter code for authentication/authorization module at WBS Coding School
 
 ## Usage
 
-- The code is organised as follows:
+The code is organised by feature. Each feature folder holds its routes, controller, model and Zod schemas. Code that several features use lives in shared folders, reached through the `#config`, `#db` and `#middleware` aliases in the `imports` field of `package.json`. Imports inside and between features are relative and keep the `.ts` extension.
 
-```
-wbs-ts-travel-journal-api/
-|- config/ => To centralise and validate env variables
-|- controllers/ => Our controller functions per resource
-|- db/ => Database connection with Mongoose
-|- middleware/ => custom middleware
-|- models/ => Our models per resource
-|- routes/ => Our routers per resource
-|- schemas/=> Zod schemas for data validations
-|- types/ => For additional types
-\_ app.ts
+```bash
+src
+├── app.ts                    # Entry point, mounts the routers
+├── config
+│   └── index.ts              # Validates environment variables (shared, #config)
+├── db
+│   └── index.ts              # MongoDB connection with Mongoose (shared, #db)
+├── middleware                # Shared middleware (#middleware)
+│   ├── errorHandler.ts
+│   ├── index.ts
+│   ├── notFoundHandler.ts
+│   └── validateBody.ts
+└── posts                     # Feature: posts
+    ├── posts.controller.ts   # Request handlers
+    ├── posts.model.ts        # Mongoose model (Post)
+    ├── posts.routes.ts       # Router for /posts
+    └── posts.schemas.ts      # Zod schemas
 ```
 
 ## Setup checklist
