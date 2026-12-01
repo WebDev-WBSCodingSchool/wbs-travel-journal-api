@@ -2,8 +2,8 @@ import cors from 'cors';
 import express from 'express';
 import '#db';
 import { errorHandler, notFoundHandler } from '#middleware';
-import { postRoutes } from '#routes';
 import { PORT } from '#config';
+import { postRoutes } from './posts/posts.routes.ts';
 
 const app = express();
 
