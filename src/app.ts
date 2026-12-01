@@ -7,12 +7,7 @@ import { postRoutes } from './posts/posts.routes.ts';
 
 const app = express();
 
-app.use(
-  cors({
-    origin: '*',
-    exposedHeaders: ['WWW-Authenticate'] // needed to send the 'refresh trigger''
-  })
-);
+app.use(cors({ origin: '*' }));
 app.use(express.json());
 
 app.use('/posts', postRoutes);
