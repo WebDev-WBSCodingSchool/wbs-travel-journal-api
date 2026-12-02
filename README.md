@@ -4,14 +4,13 @@ Starter code for authentication/authorization module at WBS Coding School
 
 ## Setup
 
-- Fork repo
-- Clone into your computer
+- Fork or clone the repo
 - `cd` into working directory
 - `npm i` to install dependencies
 - create a `.env.development.local` file with variables:
-  - `MONGO_URI` set to the same MongoDB connection string as the auth server.
-  - `DB_NAME` ONLY in case you want to override the default `travel-journal` (must match `DB_NAME` for auth server)
-  - `PORT` ONLY in case you want to override the default `8000`
+  - `MONGO_URI` set to a MongoDB connection string
+  - `DB_NAME` only if you want to override the default `travel-journal`
+  - `PORT` only if you want to override the default `8000`
 
 ## Commands
 
