@@ -15,7 +15,7 @@ Starter code for authentication/authorization module at WBS Coding School
 ## Commands
 
 - `npm run dev`: Starts development server, pulling environment variables from `.env.development.local` file
-- `npm start`: Builds and starts production server, pulling environment variables from `.env.production.local` file
+- `npm start`: Starts the production server from `dist/` (run `npm run build` first), pulling environment variables from `.env.production.local` file
 
 ## Endpoints
 
